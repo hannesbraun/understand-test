@@ -1,0 +1,9 @@
+<project name="understand-test" default="compile">
+  <target name="compile">
+    <mkdir dir="build"/>
+    <javac srcdir="src" destdir="build" includeantruntime="false" debug="true"/>
+  </target>
+  <target name="clean">
+    <delete dir="build"/>
+  </target>
+</project>
