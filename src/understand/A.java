@@ -1,5 +1,7 @@
 package understand;
 
+import java.util.ArrayList;
+
 public class A {
   C1 field;
 
@@ -16,5 +18,11 @@ public class A {
     C9 y = (C9) x;
     if (x instanceof C10) {
     }
+  }
+
+  void foo4(ArrayList<C12> xs) {
+    xs.get(0).ham(1);
+    xs.get(0).ham("a");
+    xs.get(0).spam(1);
   }
 }
